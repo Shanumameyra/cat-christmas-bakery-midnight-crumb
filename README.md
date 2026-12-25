@@ -5,8 +5,8 @@
 [![reward](https://make.fun/badge/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf/Shanumameyra/cat-christmas-bakery-midnight-crumb/reward.svg)](https://make.fun/c/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf)
 
 Entry for the make.fun picture contest **"A Cat Secretly Running a Christmas
-Bakery"** ($2, deadline 26 Dec 2026 16:05 WIB):
-https://make.fun/bounty/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf
+Bakery"** ($2, deadline 26 Dec 2026 16:05 WIB) —
+[bounty page](https://make.fun/bounty/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf).
 
 At five past midnight, with the CLOSED sign up and the humans away, the head
 baker — an orange tabby in a chef's hat and a "BOSS" badge — is caught piping
